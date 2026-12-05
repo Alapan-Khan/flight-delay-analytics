@@ -10,7 +10,19 @@ An end-to-end analysis of 12 months of U.S. domestic flight performance (Aug 202
 - Monthly on-time rate fell from 83.4% (Sep 2025) to 71.7% (Jul 2026).
 
 ## Dashboard
-`flight_delay_dashboard.pbix` (open in Power BI Desktop). Pages: Overview, Carriers, Airports. Screenshots: see `docs/` if present.
+`flight_delay_dashboard.pbix` (open in Power BI Desktop). Three pages: Overview, Carriers, Airports.
+
+**Overview**
+
+![Overview page](docs/dashboard_1_overview.jpg)
+
+**Carriers** (12 full-period carriers charted; Hawaiian and Spirit are marked partial in the table)
+
+![Carriers page](docs/dashboard_2_carriers.jpg)
+
+**Airports** (lowest arrival on-time rate first)
+
+![Airports page](docs/dashboard_3_airports.jpg)
 
 ## Data
 U.S. Bureau of Transportation Statistics, Airline On-Time Performance Data, Reporting Carrier table: https://www.transtats.bts.gov. The raw monthly files are not stored in this repository. BTS does not state a data licence on the download pages; check their terms before reusing the data.
